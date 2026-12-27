@@ -62,8 +62,8 @@ Bienvenido a NoteVerse, la plataforma que te permite capturar y compartir tus mo
 git clone https://github.com/Alex87464/Noteverse-JournalApp.git
 ```
 
-2. Ejecuta `npm install` para instalar las dependencias.
-3. Inicia la aplicación con `npm run dev` para la version de desarrollo.
+2. Ejecuta `pnpm install` para instalar las dependencias.
+3. Inicia la aplicación con `pnpm dev` para la version de desarrollo.
 
 ## Contribución
 
